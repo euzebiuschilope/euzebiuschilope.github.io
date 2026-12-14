@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://euzebiuschilope.github.io/sitemap.xml
